@@ -1,0 +1,6 @@
+{
+  "name": "PermataMobile X Diagnostic & Security Portal",
+  "description": "Solusi dan panduan diagnostik mobile banking PermataBank tidak bisa dibuka, serta verifikasi kontak resmi untuk pencegahan penipuan.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
